@@ -70,7 +70,7 @@
             &kp EXCL   &kp AT     &kp HASH   &kp DLLR   &kp PRCNT      &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR   &kp RPAR
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│ ESC      │ TAB      │          │          │ BKSP     │   │ LEFT     │ DOWN     │ UP       │ RIGHT    │ PRT SCRN │
-            &kp ESC    &kp TAB    &trans     &trans     &kp BSPC       &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT  &kp PRTSCRN
+            &kp ESC    &kp TAB    &trans     &trans     &kp BSPC       &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT  &kp PSCRN
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
         //│          │          │          │          │ DEL      │   │ HOME     │ PG DN    │ PG UP    │ END      │          │
             &trans     &trans     &trans     &trans     &kp DEL        &kp HOME   &kp PG_DN  &kp PG_UP  &kp END    &trans
